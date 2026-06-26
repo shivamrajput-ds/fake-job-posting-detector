@@ -1,0 +1,85 @@
+# Python generated files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Build / packaging
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# Cache
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Jupyter
+*.ipynb_checkpoints
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# MLflow local tracking
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Data
+data/raw/
+data/processed/
+
+# Keep data folder structure
+!data/
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Keep useful evaluation artifacts
+artifacts/*
+!artifacts/.gitkeep
+!artifacts/metrics.json
+!artifacts/model_comparison.json
+!artifacts/classification_report.txt
+
+# Local screenshots / temporary files
+screenshots/
+tmp/
+temp/
+
+# Test output files
+test_output.txt
+pytest_result.txt
+
+# Model artifact
+# Keep model file for demo unless it is too large.
+# Uncomment this only if model is too large for GitHub:
+# models/*.pkl

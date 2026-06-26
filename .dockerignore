@@ -1,0 +1,62 @@
+# Git
+.git/
+.gitignore
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# MLflow local files
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build files
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Cache
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Temporary files
+tmp/
+temp/
+screenshots/
+test_output.txt
+pytest_result.txt
+
+# Optional: exclude notebooks from Docker image
+notebooks/

@@ -1,0 +1,52 @@
+project:
+  name: fake_job_posting_detector
+  random_state: 42
+  test_size: 0.2
+
+paths:
+  raw_data_path: data/raw/fake_job_postings.csv
+  processed_data_path: data/processed/processed_fake_jobs.csv
+  model_dir: models
+  artifact_dir: artifacts
+  log_dir: logs
+  model_path: models/fake_job_tfidf_logistic.pkl
+  metrics_path: artifacts/metrics.json
+  model_comparison_path: artifacts/model_comparison.json
+  confusion_matrix_path: artifacts/confusion_matrix.png
+  classification_report_path: artifacts/classification_report.txt
+
+features:
+  target_column: fraudulent
+  combined_text_column: combined_text_v2
+  text_columns:
+    - title
+    - location
+    - department
+    - salary_range
+    - company_profile
+    - description
+    - requirements
+    - benefits
+    - employment_type
+    - required_experience
+    - required_education
+    - industry
+    - function
+
+tfidf:
+  max_features: 70000
+  min_df: 2
+  max_df: 0.95
+  ngram_range: [1, 2]
+  stop_words: english
+
+model:
+  name: LogisticRegression
+  class_weight: balanced
+  max_iter: 1000
+  solver: liblinear
+  C: 5.0
+
+mlflow:
+  experiment_name: Fake Job Posting Detector
+  tracking_uri: sqlite:///mlflow.db
